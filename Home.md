@@ -19,7 +19,13 @@ Workshop-style wiki (layout inspired by [SMBE 2025 BPP workshop wiki](https://gi
 * [S11 vs S11-lite](Choose-branch#evidence--engine-hoff--b3-style)
 
 ### [Soft-mask / trusted TE](Soft-mask-TE)
+* [soft ≠ hard](Soft-mask-TE#soft--hard-say-this-before-a0)
+* [fraction ≠ TE%](Soft-mask-TE#fraction--te)
+
 ### [Evaluate / release](Evaluate-release)
+* [METHODS required checklist](Evaluate-release#methods-required-checklist-joss--ear-tone)
+* [Non-grape L2](Evaluate-release#non-grape-l2)
+
 ### [Red-lines](Red-lines) · [Plant-sims](Plant-sims) · [Chinese-door](Chinese-door)
 
 ---
@@ -69,17 +75,9 @@ Default lab bar is **L1**. Paper/T2T is **L2** (your lineage + OMArk + second cu
 
 [Evaluate-release](Evaluate-release)
 
-### Wiki pages
+### Full page index
 
-| Page | Use when |
-|------|----------|
-| [Concepts](Concepts) | Anti-examples (oral check) |
-| [Start-tonight](Start-tonight) | Classroom stop, `RUN=1`, `print_qc` STOP |
-| [Red-lines](Red-lines) | Hard do-nots (second screen) |
-| [Choose-branch](Choose-branch) | S1 vs S11 vs S11-lite |
-| [Soft-mask-TE](Soft-mask-TE) | Trusted lib, fraction ≠ TE% |
-| [Evaluate-release](Evaluate-release) | L0/L1/L2 + checklist |
-| [Plant-sims](Plant-sims) | Three print-first plant lines |
-| [Chinese-door](Chinese-door) | Pointer to `docs/zh` |
+[Start-tonight](Start-tonight) · [Concepts](Concepts) · [Choose-branch](Choose-branch) · [Soft-mask-TE](Soft-mask-TE) · [Evaluate-release](Evaluate-release) · [Red-lines](Red-lines) · [Plant-sims](Plant-sims) · [Chinese-door](Chinese-door)
+
 
 Full ops docs live in the [main repo](https://github.com/Xuzhen-Li/gene-structure-annotation).
