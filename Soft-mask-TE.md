@@ -25,6 +25,20 @@ EDTA/`--curatedlib` tone: curatedlib must be **trusted** (manual / panel-clean).
 
 Do not switch to working/raw EDTA to inflate the fraction.
 
+
+## Soft-mask — Done when (before A0 / `RUN=1`)
+
+Tick **all** before soft-mask or any draft that needs `GENOME_SOFT`:
+
+- [ ] **curatedlib** path + version + **sha256** filled (near-species borrow OK with provenance).
+- [ ] Confirmed **not** working lib / raw EDTA / `YOUR_SHA256` / empty checksum.
+- [ ] Oral check: soft ≠ hard **and** `softmasked_fraction` ≠ genome TE%.
+- [ ] METHODS template lines ready for trusted TE (filename · version · sha256 · source).
+
+**Fail closed:** any unchecked box ⇒ **no A0** / no `RUN=1` RepeatMasker. Classroom may stop after Concepts only.
+
+Copy-paste borrow checklist (when present): [`docs/TRUSTED_TE_PATH.md`](https://github.com/Xuzhen-Li/gene-structure-annotation/blob/main/docs/TRUSTED_TE_PATH.md).
+
 ## Near-species borrow
 
 Borrowing a near-species trusted lib is **allowed** when METHODS records **filename + version + sha256**. Own build preferred when you have panel evidence.

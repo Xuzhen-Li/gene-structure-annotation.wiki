@@ -22,6 +22,7 @@ Workshop-style wiki (layout inspired by [SMBE 2025 BPP workshop wiki](https://gi
 ### [Soft-mask / trusted TE](Soft-mask-TE)
 * [soft ≠ hard](Soft-mask-TE#soft--hard-say-this-before-a0)
 * [fraction ≠ TE%](Soft-mask-TE#fraction--te)
+* [Soft-mask — Done when](Soft-mask-TE#soft-mask--done-when-before-a0--run1)
 
 ### [Evaluate / release](Evaluate-release)
 * [METHODS required checklist](Evaluate-release#methods-required-checklist-joss--ear-tone)
