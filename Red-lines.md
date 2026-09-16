@@ -17,7 +17,7 @@ Hard English do-nots. Second screen after [Home](Home) Tonight. Classroom detail
 - Do not put NLR / CDS / non-TE-track repeats into curatedlib.
 - `softmasked_fraction` after A0 = lowercase bases vs **this trusted lib** — **≠ genome-wide TE%**. Do not inflate it with working/raw EDTA libs.
 - Near-species borrow of trusted lib is OK only with **filename + version + sha256** in METHODS.
-- Never leave a literal `<paste>` / `YOUR_*` sha256 in METHODS.
+- Never leave a placeholder checksum such as `YOUR_SHA256` or an empty sha256 field in METHODS.
 - Do not casually `--overwrite` a frozen EDTA discovery tree.
 
 ## METHODS
@@ -36,7 +36,7 @@ Hard English do-nots. Second screen after [Home](Home) Tonight. Classroom detail
 - Assembly must be declared fit (`ASSEMBLY_OK`) before spending draft time.
 - BUSCO lineage must be a **named clade generation** — no bare `eukaryota` / `YOUR_*` as pasteable G6.
 - BUSCO alone is insufficient — pair with PSAURON / OMArk / AGAT as the gates require.
-- Proteins must match the release GFF; release pack under `release/<TAG>/` with GFF + proteins + METHODS + qc.
+- Proteins must match the release GFF; release pack under `release/TAG/` (your freeze id) with GFF + proteins + METHODS + qc.
 - Do not silent-replace StringTie compare with the primary draft; merge only when you truly have two+ gene sets.
 - RNA-only without proteins is not a silent S1 — do not force a broken BRAKER path.
 

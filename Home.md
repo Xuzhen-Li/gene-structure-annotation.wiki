@@ -18,6 +18,8 @@ Overlays (S7 tandem/NLR windows, S5 paper bar) are **not** a primary branch. Sof
 
 [Choose-branch](Choose-branch) · [Soft-mask-TE](Soft-mask-TE) · [Plant-sims](Plant-sims)
 
+![Structure overview](https://raw.githubusercontent.com/Xuzhen-Li/gene-structure-annotation/main/docs/figures/structure_overview.png)
+
 ## Evaluate
 
 Release grades are **L0 / L1 / L2**. Write `grade=` and `status=provisional|qualified` separately — never `status=L1`.
@@ -25,10 +27,6 @@ Release grades are **L0 / L1 / L2**. Write `grade=` and `status=provisional|qual
 Default lab bar is **L1**. Paper/T2T is **L2** (your lineage + OMArk + second curation — not a grape checkbox copy).
 
 [Evaluate-release](Evaluate-release)
-
----
-
-![Structure overview](https://raw.githubusercontent.com/Xuzhen-Li/gene-structure-annotation/main/docs/figures/structure_overview.png)
 
 ### Wiki pages
 
