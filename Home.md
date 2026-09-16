@@ -20,12 +20,16 @@ Print-first gene **structure** annotation (GFF + proteins). Not GO/KEGG — that
 | After class | [Choose-branch](Choose-branch) / soft-mask → `RUN=1` on cluster |
 
 ## Tonight
+## Tonight
 
-Submit **`my_plan.md`** (± list real paths in `local.env`). That is enough for tonight.
+| Box | Do |
+|-----|-----|
+| **Submit tonight** | `my_plan.md` (± path / DB list) — that is the homework |
+| **Print-only until review** | ``flow.py` / `print_qc_commands.py``; if `print_qc` prints `[STOP]` and exits 1 ⇒ **no** `RUN=1` |
 
-Do **not** treat BRAKER / Liftoff / `RUN=1` as tonight’s homework. Honest classroom stop: plan read + paths listed.
+Do **not** treat BRAKER / Liftoff / `RUN=1` as tonight’s deliverable.
 
-Expand: [Start-tonight](Start-tonight) · hard list: [Red-lines](Red-lines)
+Expand: [Start-tonight](Start-tonight) · [Concepts](Concepts) · [Red-lines](Red-lines)
 
 ## Path
 
@@ -49,6 +53,7 @@ Default lab bar is **L1**. Paper/T2T is **L2** (your lineage + OMArk + second cu
 
 | Page | Use when |
 |------|----------|
+| [Concepts](Concepts) | Anti-examples (oral check) |
 | [Start-tonight](Start-tonight) | Classroom stop, `RUN=1`, `print_qc` STOP |
 | [Red-lines](Red-lines) | Hard do-nots (second screen) |
 | [Choose-branch](Choose-branch) | S1 vs S11 vs S11-lite |
