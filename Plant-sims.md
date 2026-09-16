@@ -20,3 +20,5 @@ python3 pipeline/flow_tool/flow.py --answers examples/plant_sim/01_vitis_s1_s7/a
 Paired function sims live in the sibling function repo.
 
 [Home](Home) · [Choose-branch](Choose-branch)
+
+For Solanum / close-ref line: complete [S11 gap-fill — Done when](Choose-branch#s11-gap-fill--done-when) before claiming full S11.

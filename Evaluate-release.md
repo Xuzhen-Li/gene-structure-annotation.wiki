@@ -36,6 +36,28 @@ Do not copy the Vitis case as a checkbox. Self-report at least:
 
 Classroom / L1 work does **not** need the L2 section.
 
+
+## Golden pack — what “done” looks like
+
+A qualified structure release is a **directory** `release/TAG/` that looks like this (names may use `TAG.*` **and** stable aliases):
+
+```
+release/TAG/
+  TAG.gff3          # or genes.gff3
+  TAG.proteins.faa  # or proteins.faa  (matches THIS GFF)
+  METHODS.md        # grade= · status= · primary= · versions · TE sha256 · BUSCO lineage
+  qc/               # AGAT counts, BUSCO summary, PSAURON table (no private BAM/FASTQ)
+```
+
+**Done when (pack):**
+
+- [ ] `python3 pipeline/check_release_pack.py release/TAG` → exit **0** (GFF + proteins + METHODS-like file present).
+- [ ] METHODS required checklist on this page is fully ticked (classroom plan-only exempt).
+- [ ] `grade` / `status` / `primary` agree with the branch you actually ran (S11 vs S11-lite).
+- [ ] Proteins were extracted from **this** release GFF (not an older draft).
+
+**Picture for students:** if you cannot `ls` those four bullets, you are not done — you still have a working folder, not a golden pack.
+
 ## Checklists
 
 - [EVALUATION.md](https://github.com/Xuzhen-Li/gene-structure-annotation/blob/main/docs/EVALUATION.md) — full gates

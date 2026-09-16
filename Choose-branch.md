@@ -17,6 +17,21 @@ One **primary** draft. Pick by evidence — do not stack every tool “just in c
 
 **Checkpoint (GenAnT / S11 tone):** after lift, ask “did we gap-fill + pass gates?” If no → label **S11-lite**, never claim L1.
 
+
+## S11 gap-fill — Done when
+
+Tick **all** before calling the draft **S11** (not S11-lite):
+
+- [ ] Lift finished: lifted GFF exists; lift models still marked provisional until gap-fill+QC.
+- [ ] **Gap-fill ran**: unmapped / broken loci filled with a named S1 or S2 engine (tool + version in NOTES/METHODS).
+- [ ] One **primary** GFF forward (A4skip OK if single track); StringTie/lift compares are not silent replaces.
+- [ ] Oral check: “If we stopped after lift only, we must label **S11-lite** + `grade=L0` + `status=provisional`.”
+- [ ] **Not yet L1**: L1 still needs EVALUATION gates + METHODS — gap-fill Done when ≠ release Done when.
+
+**Fail closed:** any unchecked box ⇒ `primary=S11-lite` (or keep working), never claim full S11/L1.
+
+Ops helper (when present): `pipeline/A2e_s11_gapfill.md` · demo line: [Plant-sims](Plant-sims) (03 Solanum).
+
 ## Overlay ≠ primary
 
 - **S7** (plant tandem / NLR windows) — when `plant_tandem_focus: true`; still need a primary (usually S1).
