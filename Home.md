@@ -1,7 +1,28 @@
 # gene-structure-annotation
 
-Print-first gene **structure** annotation (GFF + proteins). Not GO/KEGG — that is the sibling [gene-function-annotation](https://github.com/Xuzhen-Li/gene-function-annotation/wiki).
+Workshop-style wiki (layout inspired by [SMBE 2025 BPP workshop wiki](https://github.com/bpp/smbe-2025-workshop/wiki)): **TOC → classroom stop → path → evaluate**. Not GO/KEGG — sibling [gene-function-annotation](https://github.com/Xuzhen-Li/gene-function-annotation/wiki).
 
+### Workshop map
+
+### [Start tonight (classroom)](Start-tonight)
+* [Before you click `flow.py`](Start-tonight#before-you-click-flowpy)
+* [Done when](Start-tonight#done-when)
+* [Print-only vs `RUN=1`](Start-tonight#tonight-print-only--later-run1-snakemake--np-tone)
+
+### [Concepts (anti-examples)](Concepts)
+* [softmasked_fraction ≠ TE%](Concepts#1-softmasked_fraction--genome-te)
+* [GFF ≠ function](Concepts#2-structure-gff--function-done)
+* [soft ≠ hard](Concepts#3-soft-mask--hard-mask)
+
+### [Choose branch](Choose-branch)
+* [Evidence → engine](Choose-branch#evidence--engine-hoff--b3-style)
+* [S11 vs S11-lite](Choose-branch#evidence--engine-hoff--b3-style)
+
+### [Soft-mask / trusted TE](Soft-mask-TE)
+### [Evaluate / release](Evaluate-release)
+### [Red-lines](Red-lines) · [Plant-sims](Plant-sims) · [Chinese-door](Chinese-door)
+
+---
 ## Overview
 
 | | |
