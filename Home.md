@@ -18,15 +18,18 @@ Workshop-style wiki (layout inspired by [SMBE 2025 BPP workshop wiki](https://gi
 * [Evidence → engine](Choose-branch#evidence--engine-hoff--b3-style)
 * [S11 vs S11-lite](Choose-branch#evidence--engine-hoff--b3-style)
 * [S11 gap-fill — Done when](Choose-branch#s11-gap-fill--done-when)
+* [A2e S11 gap-fill ops](https://github.com/Xuzhen-Li/gene-structure-annotation/blob/main/pipeline/A2e_s11_gapfill.md)
 
 ### [Soft-mask / trusted TE](Soft-mask-TE)
 * [soft ≠ hard](Soft-mask-TE#soft--hard-say-this-before-a0)
 * [fraction ≠ TE%](Soft-mask-TE#fraction--te)
 * [Soft-mask — Done when](Soft-mask-TE#soft-mask--done-when-before-a0--run1)
+* [TRUSTED_TE_PATH checklist](https://github.com/Xuzhen-Li/gene-structure-annotation/blob/main/docs/TRUSTED_TE_PATH.md)
 
 ### [Evaluate / release](Evaluate-release)
 * [METHODS required checklist](Evaluate-release#methods-required-checklist-joss--ear-tone)
 * [Golden pack — what done looks like](Evaluate-release#golden-pack--what-done-looks-like)
+* [LINEAGES (BUSCO/Compleasm)](https://github.com/Xuzhen-Li/gene-structure-annotation/blob/main/docs/LINEAGES.md)
 * [Non-grape L2](Evaluate-release#non-grape-l2)
 
 ### [Red-lines](Red-lines) · [Plant-sims](Plant-sims) · [Chinese-door](Chinese-door)
@@ -70,7 +73,7 @@ Overlays (S7 tandem/NLR windows, S5 paper bar) are **not** a primary branch. Sof
 
 ![Structure overview](https://raw.githubusercontent.com/Xuzhen-Li/gene-structure-annotation/main/docs/figures/structure_overview.png)
 
-[Choose-branch](Choose-branch) · [Soft-mask-TE](Soft-mask-TE) · [Plant-sims](Plant-sims)
+[Choose-branch](Choose-branch) · [Soft-mask-TE](Soft-mask-TE) · [Plant-sims](Plant-sims) · [`docs/POST_ASSEMBLY.md`](https://github.com/Xuzhen-Li/gene-structure-annotation/blob/main/docs/POST_ASSEMBLY.md)
 
 ## Evaluate
 

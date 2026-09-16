@@ -43,6 +43,8 @@ Do not mix the two boxes into one “tool table.”
 
 ## When ready (after class)
 
+Before A0 / any soft-mask `RUN=1`: tick [Soft-mask — Done when](Soft-mask-TE#soft-mask--done-when-before-a0--run1) + [`TRUSTED_TE_PATH.md`](https://github.com/Xuzhen-Li/gene-structure-annotation/blob/main/docs/TRUSTED_TE_PATH.md) (real sha256).
+
 Walk stages in `my_plan.md` with **`RUN=1` only after review**. Default with RNA+proteins and no close ref: branch **S1**.
 
 If `print_qc_commands.py` prints `[STOP]` and exits 1 (`YOUR_*`, bare `eukaryota`, empty `PROTEINS_FA`), fix `local.env` — do not paste `RUN=1` yet.

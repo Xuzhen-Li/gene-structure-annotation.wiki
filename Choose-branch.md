@@ -30,7 +30,7 @@ Tick **all** before calling the draft **S11** (not S11-lite):
 
 **Fail closed:** any unchecked box ⇒ `primary=S11-lite` (or keep working), never claim full S11/L1.
 
-Ops helper (when present): `pipeline/A2e_s11_gapfill.md` · demo line: [Plant-sims](Plant-sims) (03 Solanum).
+Ops helper: [`pipeline/A2e_s11_gapfill.md`](https://github.com/Xuzhen-Li/gene-structure-annotation/blob/main/pipeline/A2e_s11_gapfill.md) · demo line: [Plant-sims](Plant-sims) (03 Solanum).
 
 ## Overlay ≠ primary
 
