@@ -52,10 +52,12 @@ Workshop-style wiki (layout inspired by [SMBE 2025 BPP workshop wiki](https://gi
 
 | Box | Do |
 |-----|-----|
-| **Submit tonight** | `my_plan.md` (± path / DB list) — that is the homework |
+| **Submit tonight** | **`my_plan.md`** only (filename locked; ± path / DB list) — that is the homework |
 | **Print-only until review** | `flow.py` / `print_qc_commands.py`; if `print_qc` prints `[STOP]` and exits 1 ⇒ **no** `RUN=1` |
 
 Do **not** treat BRAKER / Liftoff / `RUN=1` as tonight’s deliverable.
+
+**Accept & stop:** no [Done when](Start-tonight#done-when) / green `print_qc` ⇒ **no** `RUN=1`.
 
 Expand: [Start-tonight](Start-tonight) · [Concepts](Concepts) · [Red-lines](Red-lines)
 

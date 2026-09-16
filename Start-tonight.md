@@ -12,6 +12,19 @@ Classroom / honest stop. Full hard list: [Red-lines](Red-lines).
 python3 pipeline/flow_tool/flow.py --answers my_answers.yaml -o my_plan.md
 ```
 
+
+## Accept & stop — no Done when ⇒ no cluster
+
+**Tonight deliverable (filename locked):** `my_plan.md` only (± path/DB list in `local.env`).
+
+| Gate | Rule |
+|------|------|
+| Classroom | Hand in `my_plan.md`. Do **not** claim L1 / F-L1 / finished BRAKER / IPS. |
+| Before any `RUN=1` | [Done when](#done-when) on this page **and** METHODS checklist / oral Concepts checks as applicable must be ticked. |
+| `print_qc` | Must exit **0** with **no** `[STOP]` (no `YOUR_*`, bare `eukaryota`, empty `PROTEINS_FA`). Otherwise **no cluster**. |
+
+Unchecked Done when = **forbidden** to paste `RUN=1` / sbatch.
+
 ## Done when
 
 - [ ] You generated and **read** `my_plan.md` (stages make sense).

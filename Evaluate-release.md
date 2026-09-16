@@ -8,6 +8,8 @@
 | **L1** | Qualified lab release — hard gates G1–G8 (G9 if applicable) |
 | **L2** | Paper / T2T bar — L1 **plus** S5 overlays |
 
+**Accept & stop:** METHODS checklist incomplete or `print_qc` still `[STOP]` ⇒ **no cluster / no L1 claim** (classroom plan-only exempt).
+
 **grade ≠ status** — never write `status=L1`.
 
 ## METHODS required checklist (JOSS / EAR tone)
