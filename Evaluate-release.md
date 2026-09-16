@@ -58,9 +58,13 @@ release/TAG/
 - [ ] `grade` / `status` / `primary` agree with the branch you actually ran (S11 vs S11-lite).
 - [ ] Proteins were extracted from **this** release GFF (not an older draft).
 
+EXAMPLE layout (no real sequences): [`examples/golden_pack/`](https://github.com/Xuzhen-Li/gene-structure-annotation/tree/main/examples/golden_pack).
+
 **Picture for students:** if you cannot `ls` those four bullets, you are not done — you still have a working folder, not a golden pack.
 
 ## Checklists
+
+- Recommended BUSCO/Compleasm names: [`docs/LINEAGES.md`](https://github.com/Xuzhen-Li/gene-structure-annotation/blob/main/docs/LINEAGES.md)
 
 - [EVALUATION.md](https://github.com/Xuzhen-Li/gene-structure-annotation/blob/main/docs/EVALUATION.md) — full gates
 - [EVALUATION_CHECKLIST.md](https://github.com/Xuzhen-Li/gene-structure-annotation/blob/main/docs/EVALUATION_CHECKLIST.md) — tick sheet

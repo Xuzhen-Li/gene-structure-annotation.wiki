@@ -37,7 +37,7 @@ Tick **all** before soft-mask or any draft that needs `GENOME_SOFT`:
 
 **Fail closed:** any unchecked box ⇒ **no A0** / no `RUN=1` RepeatMasker. Classroom may stop after Concepts only.
 
-Copy-paste borrow checklist (when present): [`docs/TRUSTED_TE_PATH.md`](https://github.com/Xuzhen-Li/gene-structure-annotation/blob/main/docs/TRUSTED_TE_PATH.md).
+Copy-paste borrow checklist: [`docs/TRUSTED_TE_PATH.md`](https://github.com/Xuzhen-Li/gene-structure-annotation/blob/main/docs/TRUSTED_TE_PATH.md) (no real sha256 / `YOUR_SHA256` ⇒ **forbid A0**).
 
 ## Near-species borrow
 
