@@ -20,12 +20,11 @@ Print-first gene **structure** annotation (GFF + proteins). Not GO/KEGG — that
 | After class | [Choose-branch](Choose-branch) / soft-mask → `RUN=1` on cluster |
 
 ## Tonight
-## Tonight
 
 | Box | Do |
 |-----|-----|
 | **Submit tonight** | `my_plan.md` (± path / DB list) — that is the homework |
-| **Print-only until review** | ``flow.py` / `print_qc_commands.py``; if `print_qc` prints `[STOP]` and exits 1 ⇒ **no** `RUN=1` |
+| **Print-only until review** | `flow.py` / `print_qc_commands.py`; if `print_qc` prints `[STOP]` and exits 1 ⇒ **no** `RUN=1` |
 
 Do **not** treat BRAKER / Liftoff / `RUN=1` as tonight’s deliverable.
 
