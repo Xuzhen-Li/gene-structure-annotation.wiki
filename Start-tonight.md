@@ -18,6 +18,16 @@ python3 pipeline/flow_tool/flow.py --answers my_answers.yaml -o my_plan.md
 - [ ] Paths in `local.env` are listed **or** honestly left empty for tonight.
 - [ ] You can say one line: write `grade=` and `status=` separately (never `status=L1`).
 
+
+## Tonight: print only · Later: `RUN=1` (Snakemake `-np` tone)
+
+| Box | Do |
+|-----|-----|
+| **Tonight** | `flow.py` → read plan; optional `print_qc_commands.py` — if `[STOP]` / exit 1, **stop** |
+| **Cluster later** | Fix real env, then `RUN=1 bash pipeline/…` only after review |
+
+Do not mix the two boxes into one “tool table.”
+
 ## When ready (after class)
 
 Walk stages in `my_plan.md` with **`RUN=1` only after review**. Default with RNA+proteins and no close ref: branch **S1**.

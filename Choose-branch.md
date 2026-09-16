@@ -2,13 +2,20 @@
 
 ![S11 vs S1](https://raw.githubusercontent.com/Xuzhen-Li/gene-structure-annotation/main/docs/figures/s11_vs_s1.png)
 
-## Primary drafts
+## Evidence → engine (Hoff / B3 style)
 
-| You have | Branch | Meaning |
-|----------|--------|---------|
-| RNA + proteins, **no** close curated ref | **S1** | BRAKER + StringTie **compare** (default) |
-| Close curated reference GFF you trust | **S11** | Liftover-**first** + **gap-fill** (may reach L1) |
-| Lift only, no gap-fill | **S11-lite** | `grade=L0` + `status=provisional` — **not** L1 |
+One **primary** draft. Pick by evidence — do not stack every tool “just in case.”
+
+| Evidence you actually have | Primary | Engine (short) |
+|----------------------------|---------|----------------|
+| RNA + proteins, **no** close curated GFF | **S1** | BRAKER + StringTie **compare** |
+| Proteins only (no RNA) | **S2** | GALBA / GeMoMa |
+| Close curated reference GFF you trust | **S11** | Lift **first**, then **gap-fill** (may reach L1) |
+| Lift only, stop before gap-fill | **S11-lite** | `grade=L0` + `status=provisional` — **not** L1 |
+| GPU ab initio as a **compare** lane | **S13** | Helixer / Tiberius / ANNEVO — not a silent replace when RNA exists |
+| Classic EVM/PASA stack | **S14** | See `docs/steps/dclab/` |
+
+**Checkpoint (GenAnT / S11 tone):** after lift, ask “did we gap-fill + pass gates?” If no → label **S11-lite**, never claim L1.
 
 ## Overlay ≠ primary
 

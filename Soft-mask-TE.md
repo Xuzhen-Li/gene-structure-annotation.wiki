@@ -1,19 +1,38 @@
 # Soft-mask / trusted TE
 
-## Why trusted
+Concept first (GTN RepeatMasker / ACTG lab style), then tools.
 
-BRAKER-class predictors over-call inside repeats if you skip masking, **hard**-mask to `N`, or soft-mask with a library that still holds **host genes** or **untrusted consensi**.
+## Soft ≠ hard (say this before A0)
 
-A big FASTA after `cat` + CD-HIT is **not** a curatedlib. Only the **trusted** product goes to `--curatedlib` / gene soft-mask.
+| | Soft-mask (`-xsmall`) | Hard-mask |
+|--|----------------------|-----------|
+| Sequence | Repeats become **lowercase** | Repeats become **`N`** |
+| For BRAKER/GALBA | **Use soft** | Hard-mask **truncates genes silently** — do not train / predict on N-out exons |
+
+**Checkpoint before you claim A0 done:** can you answer “soft ≠ hard” in one sentence? If not, stop.
+
+## Why trusted curatedlib
+
+BRAKER-class predictors over-call inside repeats if you skip masking, hard-mask to `N`, or soft-mask with a library that still holds **host genes** or **untrusted consensi**.
+
+EDTA/`--curatedlib` tone: curatedlib must be **trusted** (manual / panel-clean). A big FASTA after `cat` + CD-HIT, raw EDTA, or whole working lib is **not** curatedlib.
 
 ## Fraction ≠ TE%
 
-`softmasked_fraction` after A0 = lowercase bases vs **this trusted library**, not genome-wide TE content. A thin trusted lib can look “low” — that is expected. Do not switch to working/raw EDTA to inflate the number.
+`softmasked_fraction` after A0 = lowercase bases vs **this trusted library**, **not** genome-wide TE content.
+
+**Anti-example:** “softmasked_fraction is 12%, so TE is 12% of the genome.” Wrong — that number is mask vs *this* lib, not TE biology.
+
+Do not switch to working/raw EDTA to inflate the fraction.
 
 ## Near-species borrow
 
-Borrowing a near-species trusted lib is OK when METHODS records **filename + version + sha256**. Own build preferred when you have panel evidence.
+Borrowing a near-species trusted lib is **allowed** when METHODS records **filename + version + sha256**. Own build preferred when you have panel evidence.
 
-Hard list: [Red-lines](Red-lines) · full scheme: [docs/TE_LIBRARY.md](https://github.com/Xuzhen-Li/gene-structure-annotation/blob/main/docs/TE_LIBRARY.md)
+## TE floor ≠ gene product
+
+Trusted soft-mask is a **precondition** for gene calling — it is not a catalog of crop gene products. Do not present TE consensi as the gene annotation.
+
+Hard list: [Red-lines](Red-lines) · full scheme: [docs/TE_LIBRARY.md](https://github.com/Xuzhen-Li/gene-structure-annotation/blob/main/docs/TE_LIBRARY.md) · GTN soft vs hard: [RepeatMasker tutorial](https://training.galaxyproject.org/training-material/topics/genome-annotation/tutorials/repeatmasker/tutorial.html)
 
 [Home](Home) · [Choose-branch](Choose-branch)
