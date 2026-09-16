@@ -1,25 +1,33 @@
-# Start tonight (Classroom)
+# Start tonight (structure)
 
-## What to submit tonight
+Classroom / honest stop. Full hard list: [Red-lines](Red-lines).
 
-1. Generate and **read** `my_plan.md` (from `flow.py` + your answers).
-2. Optionally list real paths in `config/local.env` (every `/path/to` replaced).
-3. Know what L1 ticks mean on the checklist — you do **not** need to finish them tonight.
+## Before you click `flow.py`
 
-That is the **Classroom / honest stop**.
+1. Clone [gene-structure-annotation](https://github.com/Xuzhen-Li/gene-structure-annotation).
+2. Copy `pipeline/flow_tool/answers.example.yaml` → `my_answers.yaml` and answer the yes/no evidence questions.
+3. Optional: copy `config/example.env` → `config/local.env` and list paths (placeholders are OK if you **stop** tonight).
 
-## What is NOT tonight
+```bash
+python3 pipeline/flow_tool/flow.py --answers my_answers.yaml -o my_plan.md
+```
 
-- Do **not** run BRAKER, Liftoff, EVM, or full QC as the classroom deliverable.
-- Do **not** paste `RUN=1` blocks until you have reviewed the printed commands and have cluster/containers + data.
-- Do **not** treat a thin Home / README skim as “done” without opening `my_plan.md`.
+## Done when
 
-## When ready (after review)
+- [ ] You generated and **read** `my_plan.md` (stages make sense).
+- [ ] Paths in `local.env` are listed **or** honestly left empty for tonight.
+- [ ] You can say one line: write `grade=` and `status=` separately (never `status=L1`).
+
+## When ready (after class)
 
 Walk stages in `my_plan.md` with **`RUN=1` only after review**. Default with RNA+proteins and no close ref: branch **S1**.
 
-## `print_qc` honesty
+If `print_qc_commands.py` prints `[STOP]` and exits 1 (`YOUR_*`, bare `eukaryota`, empty `PROTEINS_FA`), fix `local.env` — do not paste `RUN=1` yet.
 
-`python3 pipeline/print_qc_commands.py` may print **`[STOP]`** and **`exit 1`** when lineage/paths are still `YOUR_*` placeholders or bare `eukaryota`. That is intentional: fix `local.env` before treating QC as runnable.
+## Keypoints
 
-See also: [Red-lines](Red-lines) · [Home](Home)
+1. **`my_plan.md` is tonight’s deliverable** — not BRAKER / Liftoff.
+2. **S11 ≠ S11-lite** — lift+gap-fill may reach L1; lift-only stays provisional.
+3. **`[STOP]` means fix env** — placeholders are not a runnable QC plan.
+
+[Home](Home) · [Choose-branch](Choose-branch) · [Red-lines](Red-lines)

@@ -2,6 +2,23 @@
 
 Print-first gene **structure** annotation (GFF + proteins). Not GO/KEGG — that is the sibling [gene-function-annotation](https://github.com/Xuzhen-Li/gene-function-annotation/wiki).
 
+## Overview
+
+| | |
+|--|--|
+| **Objectives** | (a) Produce `my_plan.md`. (b) Name a **primary** branch (S1 / S11 / S11-lite…). (c) State that tonight’s stop ≠ BRAKER / Liftoff. |
+| **Time** | Classroom stop ≈ **30–45 min** (plan only). |
+| **Requirements** | Clone this repo; edit answers + (optional) path list in `local.env`. |
+
+## Agenda (classroom)
+
+| Min | Do |
+|-----|-----|
+| 0–10 | Read **Tonight** + skim [Red-lines](Red-lines) |
+| 10–25 | Run `flow.py` → open `my_plan.md` |
+| 25–40 | List paths in `local.env` **or** honest stop |
+| After class | [Choose-branch](Choose-branch) / soft-mask → `RUN=1` on cluster |
+
 ## Tonight
 
 Submit **`my_plan.md`** (± list real paths in `local.env`). That is enough for tonight.
@@ -16,9 +33,9 @@ Pick a **primary** draft: **S1** (RNA+proteins, no close ref) or **S11** (close 
 
 Overlays (S7 tandem/NLR windows, S5 paper bar) are **not** a primary branch. Soft-mask only with a **trusted** TE curatedlib before drafts.
 
-[Choose-branch](Choose-branch) · [Soft-mask-TE](Soft-mask-TE) · [Plant-sims](Plant-sims)
-
 ![Structure overview](https://raw.githubusercontent.com/Xuzhen-Li/gene-structure-annotation/main/docs/figures/structure_overview.png)
+
+[Choose-branch](Choose-branch) · [Soft-mask-TE](Soft-mask-TE) · [Plant-sims](Plant-sims)
 
 ## Evaluate
 
