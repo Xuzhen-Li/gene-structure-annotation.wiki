@@ -1,5 +1,13 @@
 # Soft-mask / trusted TE
 
+## Before A0 (30 s)
+
+- [ ] Near-species **borrow** *or* own **curated** trusted lib — not working / raw EDTA / `cat`+CD-HIT
+- [ ] Real **`sha256sum`** hex → METHODS (**no** `YOUR_SHA256` / FILL / empty)
+- [ ] Soft-mask **Done when** (below) ticked before any A0 `RUN=1`
+
+Offline clone checklist: [`docs/TRUSTED_TE_PATH.md`](https://github.com/Xuzhen-Li/gene-structure-annotation/blob/main/docs/TRUSTED_TE_PATH.md).
+
 Concept first (GTN RepeatMasker / ACTG lab style), then tools.
 
 ## Soft ≠ hard (say this before A0)

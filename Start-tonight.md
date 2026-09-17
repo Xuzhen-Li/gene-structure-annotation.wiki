@@ -2,6 +2,8 @@
 
 Classroom / honest stop. Full hard list: [Red-lines](Red-lines).
 
+**Offline (in clone):** [`docs/CLASSROOM_TONIGHT.md`](https://github.com/Xuzhen-Li/gene-structure-annotation/blob/main/docs/CLASSROOM_TONIGHT.md) mirrors Done when + submit + `print_qc` STOP.
+
 ## Before you click `flow.py`
 
 1. Clone [gene-structure-annotation](https://github.com/Xuzhen-Li/gene-structure-annotation).
