@@ -32,6 +32,9 @@ Tick **all** before calling the draft **S11** (not S11-lite):
 
 Ops helper: [`pipeline/A2e_s11_gapfill.md`](https://github.com/Xuzhen-Li/gene-structure-annotation/blob/main/pipeline/A2e_s11_gapfill.md) · demo line: [Plant-sims](Plant-sims) (03 Solanum).
 
+
+**Classroom compare:** Helixer ↔ BRAKER scaffold (S13 overlay, not default prod) — [`docs/COMPARE_HELIXER_BRAKER.md`](https://github.com/Xuzhen-Li/gene-structure-annotation/blob/main/docs/COMPARE_HELIXER_BRAKER.md).
+
 ## Overlay ≠ primary
 
 - **S7** (plant tandem / NLR windows) — when `plant_tandem_focus: true`; still need a primary (usually S1).

@@ -49,6 +49,8 @@ Walk stages in `my_plan.md` with **`RUN=1` only after review**. Default with RNA
 
 If `print_qc_commands.py` prints `[STOP]` and exits 1 (`YOUR_*`, bare `eukaryota`, empty `PROTEINS_FA`), fix `local.env` — do not paste `RUN=1` yet.
 
+Optional literacy: [Helixer ↔ BRAKER compare](https://github.com/Xuzhen-Li/gene-structure-annotation/blob/main/docs/COMPARE_HELIXER_BRAKER.md) (classroom S13; print plans only).
+
 ## Keypoints
 
 1. **`my_plan.md` is tonight’s deliverable** — not BRAKER / Liftoff.
