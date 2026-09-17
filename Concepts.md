@@ -1,6 +1,6 @@
 # Concepts (copy these wrong → fail the oral check)
 
-Three anti-examples students actually say. Full hard list: [Red-lines](Red-lines). Soft-mask detail: [Soft-mask-TE](Soft-mask-TE).
+Four anti-examples students actually say. Full hard list: [Red-lines](Red-lines). Soft-mask detail: [Soft-mask-TE](Soft-mask-TE).
 
 ## 1) `softmasked_fraction` ≠ genome TE%
 
@@ -17,10 +17,15 @@ Three anti-examples students actually say. Full hard list: [Red-lines](Red-lines
 **Wrong:** “We N-masked repeats so BRAKER won’t see TEs.”  
 **Right:** Soft-mask keeps sequence as lowercase. Hard-mask to `N` **truncates genes silently** — do not predict on hard-masked genomes.
 
+## 4) TE floor ≠ gene product
+
+**Wrong:** “We built a TE library, so gene annotation is done.”  
+**Right:** Trusted TE is the **soft-mask floor** before drafts. Gene products are GFF + proteins — a separate layer.
+
 ## Checkpoint before A0
 
 Can you answer soft ≠ hard in one sentence? If not, stop — then run soft-mask with a **trusted** curatedlib only.
 
-Chinese teaching: [`docs/zh/05_softmask与A0.md`](https://github.com/Xuzhen-Li/gene-structure-annotation/blob/main/docs/zh/05_softmask与A0.md)
+Chinese teaching: [`docs/zh/05_softmask与A0.md`](https://github.com/Xuzhen-Li/gene-structure-annotation/blob/main/docs/zh/05_softmask与A0.md) · [`docs/zh/02_TE与基因的关系.md`](https://github.com/Xuzhen-Li/gene-structure-annotation/blob/main/docs/zh/02_TE与基因的关系.md)
 
 [Home](Home) · [Soft-mask-TE](Soft-mask-TE) · [Chinese-door](Chinese-door)
