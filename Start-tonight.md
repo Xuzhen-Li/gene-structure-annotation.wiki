@@ -55,6 +55,6 @@ Optional literacy: [Helixer ↔ BRAKER compare](https://github.com/Xuzhen-Li/gen
 
 1. **`my_plan.md` is tonight’s deliverable** — not BRAKER / Liftoff.
 2. **S11 ≠ S11-lite** — lift+gap-fill may reach L1; lift-only stays provisional.
-3. **`[STOP]` means fix env** — placeholders are not a runnable QC plan.
+3. **`[STOP]` means fix env** — placeholders are not a runnable QC plan. Browsing with `--env config/example.env` **will** show `[STOP]` — **expected**, not a broken printer.
 
 [Home](Home) · [Choose-branch](Choose-branch) · [Red-lines](Red-lines)
