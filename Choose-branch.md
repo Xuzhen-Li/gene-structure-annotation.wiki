@@ -17,6 +17,11 @@ One **primary** draft. Pick by evidence — do not stack every tool “just in c
 
 **Checkpoint (GenAnT / S11 tone):** after lift, ask “did we gap-fill + pass gates?” If no → label **S11-lite**, never claim L1.
 
+## S11-lite
+
+**Lift only** — stop before gap-fill. Write `primary=S11-lite`, `grade=L0`, `status=provisional`. Not L1. Not full S11.
+
+Oral check: “If we stopped after lift only, we must label S11-lite.”
 
 ## S11 gap-fill — Done when
 

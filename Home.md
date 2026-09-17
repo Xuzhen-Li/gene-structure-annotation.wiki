@@ -16,7 +16,7 @@ Workshop-style wiki (layout inspired by [SMBE 2025 BPP workshop wiki](https://gi
 
 ### [Choose branch](Choose-branch)
 * [Evidence → engine](Choose-branch#evidence--engine-hoff--b3-style)
-* [S11 vs S11-lite](Choose-branch#evidence--engine-hoff--b3-style)
+* [S11 vs S11-lite](Choose-branch#s11-lite)
 * [S11 gap-fill — Done when](Choose-branch#s11-gap-fill--done-when)
 * [A2e S11 gap-fill ops](https://github.com/Xuzhen-Li/gene-structure-annotation/blob/main/pipeline/A2e_s11_gapfill.md)
 * [Entry modes + merge QC](https://github.com/Xuzhen-Li/gene-structure-annotation/blob/main/docs/MERGE_AND_ENTRIES.md)
@@ -62,7 +62,7 @@ Workshop-style wiki (layout inspired by [SMBE 2025 BPP workshop wiki](https://gi
 
 Do **not** treat BRAKER / Liftoff / `RUN=1` as tonight’s deliverable.
 
-**Accept & stop:** no [Done when](Start-tonight#done-when) / green `print_qc` ⇒ **no** `RUN=1`.
+**Accept & stop:** no [Done when](Start-tonight#done-when) / green `python3 pipeline/print_qc_commands.py` ⇒ **no** `RUN=1`.
 
 Expand: [Start-tonight](Start-tonight) · [Concepts](Concepts) · [Red-lines](Red-lines)
 
@@ -84,9 +84,4 @@ Default lab bar is **L1**. Paper/T2T is **L2** (your lineage + OMArk + second cu
 
 [Evaluate-release](Evaluate-release)
 
-### Full page index
-
-[Start-tonight](Start-tonight) · [Concepts](Concepts) · [Choose-branch](Choose-branch) · [Soft-mask-TE](Soft-mask-TE) · [Evaluate-release](Evaluate-release) · [Red-lines](Red-lines) · [Plant-sims](Plant-sims) · [Chinese-door](Chinese-door)
-
-
-Full ops docs live in the [main repo](https://github.com/Xuzhen-Li/gene-structure-annotation).
+Full ops docs: [main repo](https://github.com/Xuzhen-Li/gene-structure-annotation). Workshop map above is the page index.
