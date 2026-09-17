@@ -35,6 +35,8 @@ Ops helper: [`pipeline/A2e_s11_gapfill.md`](https://github.com/Xuzhen-Li/gene-st
 
 **Classroom compare:** Helixer ↔ BRAKER scaffold (S13 overlay, not default prod) — [`docs/COMPARE_HELIXER_BRAKER.md`](https://github.com/Xuzhen-Li/gene-structure-annotation/blob/main/docs/COMPARE_HELIXER_BRAKER.md).
 
+**Entry modes + merge QC:** print-first / stage walk / no Snakemake in-repo — [`docs/MERGE_AND_ENTRIES.md`](https://github.com/Xuzhen-Li/gene-structure-annotation/blob/main/docs/MERGE_AND_ENTRIES.md).
+
 ## Overlay ≠ primary
 
 - **S7** (plant tandem / NLR windows) — when `plant_tandem_focus: true`; still need a primary (usually S1).

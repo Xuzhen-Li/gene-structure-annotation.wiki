@@ -19,6 +19,7 @@ Workshop-style wiki (layout inspired by [SMBE 2025 BPP workshop wiki](https://gi
 * [S11 vs S11-lite](Choose-branch#evidence--engine-hoff--b3-style)
 * [S11 gap-fill — Done when](Choose-branch#s11-gap-fill--done-when)
 * [A2e S11 gap-fill ops](https://github.com/Xuzhen-Li/gene-structure-annotation/blob/main/pipeline/A2e_s11_gapfill.md)
+* [Entry modes + merge QC](https://github.com/Xuzhen-Li/gene-structure-annotation/blob/main/docs/MERGE_AND_ENTRIES.md)
 
 ### [Soft-mask / trusted TE](Soft-mask-TE)
 * [soft ≠ hard](Soft-mask-TE#soft--hard-say-this-before-a0)
