@@ -37,10 +37,13 @@ Ops helper: [`pipeline/A2e_s11_gapfill.md`](https://github.com/Xuzhen-Li/gene-st
 
 **Entry modes + merge QC:** print-first / stage walk / no Snakemake in-repo — [`docs/MERGE_AND_ENTRIES.md`](https://github.com/Xuzhen-Li/gene-structure-annotation/blob/main/docs/MERGE_AND_ENTRIES.md).
 
+**EGAPx / S8 (对照, not primary):** optional NCBI compare / GenBank door — [`docs/EGAPX_COMPARE.md`](https://github.com/Xuzhen-Li/gene-structure-annotation/blob/main/docs/EGAPX_COMPARE.md).
+
 ## Overlay ≠ primary
 
 - **S7** (plant tandem / NLR windows) — when `plant_tandem_focus: true`; still need a primary (usually S1).
 - **S5** — paper/T2T extras on top of L1; say “L2 with S5 overlay”, not “take the S5 branch”.
+- **S8** — NCBI EGAPx parallel 对照 / submission door; not a silent primary ([`EGAPX_COMPARE.md`](https://github.com/Xuzhen-Li/gene-structure-annotation/blob/main/docs/EGAPX_COMPARE.md)).
 
 Half-done Liftoff stays `close_curated_ref: false` until the GFF is trusted.
 
