@@ -2,8 +2,6 @@
 
 Workshop-style wiki (layout inspired by [SMBE 2025 BPP workshop wiki](https://github.com/bpp/smbe-2025-workshop/wiki)): **TOC → classroom stop → path → evaluate**. Not GO/KEGG — sibling [gene-function-annotation](https://github.com/Xuzhen-Li/gene-function-annotation/wiki).
 
-**Board:** [Annotation Project](https://github.com/users/Xuzhen-Li/projects/2) — structure→function.
-
 ### Workshop map
 
 ### [Start tonight (classroom)](Start-tonight)
