@@ -20,7 +20,7 @@ python3 pipeline/flow_tool/flow.py --answers my_answers.yaml -o my_plan.md
 | Gate | Rule |
 |------|------|
 | Classroom | Hand in `my_plan.md`. Do **not** claim L1 / F-L1 / finished BRAKER / IPS. |
-| Before any `RUN=1` | [Done when](#done-when) on this page **and** METHODS checklist / oral Concepts checks as applicable must be ticked. |
+| Before any `RUN=1` | [Done when](#done-when) on this page **and** METHODS checklist / oral [Concepts](Concepts) checks as applicable must be ticked. |
 | `python3 pipeline/print_qc_commands.py` | Must exit **0** with **no** `[STOP]` (no `YOUR_*`, bare `eukaryota`, empty `PROTEINS_FA`). Otherwise **no cluster**. |
 
 Unchecked Done when = **forbidden** to paste `RUN=1` / sbatch.
@@ -29,7 +29,7 @@ Unchecked Done when = **forbidden** to paste `RUN=1` / sbatch.
 
 - [ ] You generated and **read** `my_plan.md` (stages make sense).
 - [ ] Paths in `local.env` are listed **or** honestly left empty for tonight.
-- [ ] You can say one line: write `grade=` and `status=` separately (never `status=L1`).
+- [ ] You can say one line: write `grade=` and `status=` separately (never `status=L1`). Oral: [Concepts](Concepts).
 
 
 ## Tonight: print only · Later: `RUN=1` (Snakemake `-np` tone)
@@ -57,4 +57,4 @@ Optional literacy: [Helixer ↔ BRAKER compare](https://github.com/Xuzhen-Li/gen
 2. **S11 ≠ S11-lite** — lift+gap-fill may reach L1; lift-only stays provisional.
 3. **`[STOP]` means fix env** — placeholders are not a runnable QC plan. Browsing with `--env config/example.env` **will** show `[STOP]` — **expected**, not a broken printer.
 
-[Home](Home) · [Choose-branch](Choose-branch) · [Red-lines](Red-lines)
+[Home](Home) · [Concepts](Concepts) · [Choose-branch](Choose-branch) · [Red-lines](Red-lines)
